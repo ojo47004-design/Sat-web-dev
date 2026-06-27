@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8" />
     <title>My profile page </title>
+    <link rel="stylesheet" href="./style.css">
     <style>
         body{
             font-family: 'Times New Roman', Times, serif;
-            background-color: beige;
+            background-color:beige;
             margin: 0%;
             padding:0%;
         }
@@ -54,15 +55,25 @@
         details {
             margin:top 10px;
         }
+        h1{
+            color: red;
+        }
+        .john-doe {
+            color: yellow;
+        }
+        #web{
+            color: brown;
+
+        }
     </style>
 </head>
 <body>
     <header>
-        <h1> CHRISTOPHER OJO </h1>
+        <h1 style="color:gold; background-color:beige;" > CHRISTOPHER OJO </h1>
         <p>Frentend student</p>
     </header>
     <section>
-        <h2> PROFILE PICTURE</h2>
+        <h2 id="fish"> PROFILE PICTURE</h2>
         <img src="IMG_20260128_165919_599.jpg"
         alt="PHOTO"
         width="200"
@@ -70,12 +81,12 @@
     </section>
 
     <section>
-        <h2>ABOUT CHRIS</h2>
+        <h2 class="john-doe">ABOUT CHRIS</h2>
         <p>I am chris ojo. A young boy who is trying to lean HTML, CSS and others, i'm a student of unilesa osun.</p> 
     </section>
     
-    <section>
-        <h2>Education</h2>
+    <section class="omo">
+        <h2 id="web">Education</h2>
         <ul>
             <li>Primary school Certificate</li>
             <li>Secondary school Certicate</li>
@@ -85,7 +96,7 @@
     </section>
 
     <section>
-        <h2> Skills</h2>
+        <h2 class="omoye"> Skills</h2>
         <ul>
             <li>HTML</li>
             <li>CSS</li>
@@ -105,7 +116,7 @@
     </section>
  <form>
     <section>
-        <h2>CONTACT ME </h2>
+        <h2 id="ojo">CONTACT ME </h2>
             <label for="full name"> Full Name </label>
             <input type="text" id="full name" name="full name">
     
@@ -126,7 +137,7 @@
 
     <section>
          <table border="1" cellpadding="10" cellspacing="0">
-            <h2> my portfolio</h2>
+            <h2 class="chris"> my portfolio</h2>
             <tr>
                 <th>Information </th>
                 <th>Details</th>
@@ -155,5 +166,44 @@
          </table>
     
     </section>
+
+    <div>
+        <span
+         style="display: block ;background-color: red;">CHRIS </span>
+         <span
+         style="display: inline;background-color:rgb(186, 201, 45);">SOLA</span>
+         <span style="display: inline-block;background-color: aqua; width: 280px;
+         height: 200px;">FISH</span>
+    </div>
+
+    <div style="display: flex; flex-direction:row;gap:10px; justify-content:space-evenly; align-items: stretch;">
+        <div style="background-color: rgb(109, 109, 12);">box 1</div>
+        <div style="background-color: aqua;">box 2</div>
+        <div style="background-color:red;">box 3</div>
+    </div>
+    <h1>LOGO</h1>
+    <nav></nav>
+    <div style="background-color: rebeccapurple; display: grid;grid-template-columns: repeat(3,1fr); gap: 10px; ;">
+        <div style="background-color: red;">BOX1</div>
+        <div style="background-color: black;">BOX2</div>
+        <div style=" background-color: red;"> BOX3</div>
+        <div style=" background-color: black;"> BOX 4</div>
+        <div style="background-color: red;"> BOX 5</div>
+        <div style=" background-color: black;"> BOX6</div>
+        <div style="background-color: red;">BOX7</div>
+        <div style="background-color: black;"> BOX8</div>
+        <div style="background-color: red;"> BOX 9</div>
+        <div style="background-color: rgb(11, 11, 11);">OX10</div>
+        <div style="background-color: red;">BOX11</div>
+        <div style="background-color: rgb(19, 18, 18);">BOX 12</div>
+        <div style="background-color: red;"> BOX13</div>
+        <div style="background-color: rgb(16, 15, 15);"> BOX14</div>
+        <div style="background-color: red;">BOX15</div>
+
+    </div>
+    
+    <div class="media">
+        <h1 class="phone"> CHRIS</h1>
+    </div>
 </body>
 </html>
